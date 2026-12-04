@@ -47,7 +47,7 @@ Through this project, I practiced:
 
 👩‍💻 Author
 
-Created by: Mahima
+Created by: MAHI SINGH
 
 ---
 
